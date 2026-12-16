@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-15T12:57:11.129944+00:00",
+  "generated_utc": "2026-12-16T07:46:49.151780+00:00",
   "candidate_count": 325,
-  "valid_count": 315,
+  "valid_count": 312,
   "minimum_required": 200,
-  "invalid_count": 10,
-  "ohlc_repaired_rows": 141980,
+  "invalid_count": 13,
+  "ohlc_repaired_rows": 141981,
   "ohlc_invalid_rows": 0,
   "status": "pass",
   "tickers": [
@@ -12,81 +12,81 @@
       "ticker": "SEME.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1271,
+      "rows": 1270,
       "ohlc_repaired_rows": 141,
       "ohlc_invalid_rows": 0,
       "first_date": "2021-12-13",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XAIX.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1419,
+      "rows": 1418,
       "ohlc_repaired_rows": 279,
       "ohlc_invalid_rows": 0,
       "first_date": "2021-05-19",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "TNOW.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2275,
+      "rows": 2274,
       "ohlc_repaired_rows": 190,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "AICU.MI",
       "status": "valid",
       "reason": "",
-      "rows": 548,
+      "rows": 547,
       "ohlc_repaired_rows": 221,
       "ohlc_invalid_rows": 0,
       "first_date": "2024-10-14",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "EMCR.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 425,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "EMMH.MI",
       "status": "valid",
       "reason": "",
-      "rows": 622,
+      "rows": 621,
       "ohlc_repaired_rows": 152,
       "ohlc_invalid_rows": 0,
       "first_date": "2024-07-01",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "HYEM.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2171,
+      "rows": 2170,
       "ohlc_repaired_rows": 938,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-05-29",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "EBBB.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 246,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "CBEF.MI",
@@ -102,31 +102,31 @@
       "ticker": "SRIUC.MI",
       "status": "valid",
       "reason": "",
-      "rows": 830,
+      "rows": 829,
       "ohlc_repaired_rows": 178,
       "ohlc_invalid_rows": 0,
       "first_date": "2023-09-06",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "SRIC3.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1767,
+      "rows": 1766,
       "ohlc_repaired_rows": 102,
       "ohlc_invalid_rows": 0,
       "first_date": "2020-01-06",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XZE5.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1548,
+      "rows": 1547,
       "ohlc_repaired_rows": 498,
       "ohlc_invalid_rows": 0,
       "first_date": "2020-11-11",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "FAMSF3.MI",
@@ -152,11 +152,11 @@
       "ticker": "HECB.MI",
       "status": "valid",
       "reason": "",
-      "rows": 305,
+      "rows": 304,
       "ohlc_repaired_rows": 38,
       "ohlc_invalid_rows": 0,
       "first_date": "2025-10-01",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "IQEC.MI",
@@ -172,16 +172,16 @@
       "ticker": "IEAA.MI",
       "status": "valid",
       "reason": "",
-      "rows": 695,
+      "rows": 694,
       "ohlc_repaired_rows": 31,
       "ohlc_invalid_rows": 0,
       "first_date": "2024-03-15",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "BE26.MI",
-      "status": "valid",
-      "reason": "",
+      "status": "invalid",
+      "reason": "stale",
       "rows": 609,
       "ohlc_repaired_rows": 55,
       "ohlc_invalid_rows": 0,
@@ -192,11 +192,11 @@
       "ticker": "COOL.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1270,
+      "rows": 1269,
       "ohlc_repaired_rows": 450,
       "ohlc_invalid_rows": 0,
       "first_date": "2021-12-14",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "SEUC.MI",
@@ -222,21 +222,21 @@
       "ticker": "V3RE.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1036,
+      "rows": 1035,
       "ohlc_repaired_rows": 248,
       "ohlc_invalid_rows": 0,
       "first_date": "2022-11-15",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "ETFUSC.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1823,
+      "rows": 1822,
       "ohlc_repaired_rows": 867,
       "ohlc_invalid_rows": 0,
       "first_date": "2019-10-11",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "USCBC.MI",
@@ -252,26 +252,26 @@
       "ticker": "FAMLSS.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1081,
+      "rows": 1080,
       "ohlc_repaired_rows": 350,
       "ohlc_invalid_rows": 0,
       "first_date": "2022-09-13",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "HAGG.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1242,
+      "rows": 1241,
       "ohlc_repaired_rows": 484,
       "ohlc_invalid_rows": 0,
       "first_date": "2022-01-25",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "BS26.MI",
-      "status": "valid",
-      "reason": "",
+      "status": "invalid",
+      "reason": "stale",
       "rows": 646,
       "ohlc_repaired_rows": 138,
       "ohlc_invalid_rows": 0,
@@ -303,7 +303,7 @@
       "status": "valid",
       "reason": "",
       "rows": 1645,
-      "ohlc_repaired_rows": 454,
+      "ohlc_repaired_rows": 455,
       "ohlc_invalid_rows": 0,
       "first_date": "2020-06-26",
       "last_date": "2026-12-15"
@@ -312,11 +312,11 @@
       "ticker": "V3GF.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1415,
+      "rows": 1414,
       "ohlc_repaired_rows": 419,
       "ohlc_invalid_rows": 0,
       "first_date": "2021-05-25",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XZBU.MI",
@@ -332,41 +332,41 @@
       "ticker": "AHYE.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2208,
+      "rows": 2207,
       "ohlc_repaired_rows": 117,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-04-05",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "HYSRI.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1447,
+      "rows": 1446,
       "ohlc_repaired_rows": 261,
       "ohlc_invalid_rows": 0,
       "first_date": "2021-04-09",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "FAMEUS.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1077,
+      "rows": 1076,
       "ohlc_repaired_rows": 505,
       "ohlc_invalid_rows": 0,
       "first_date": "2022-09-20",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XAT1.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2154,
+      "rows": 2153,
       "ohlc_repaired_rows": 237,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-06-22",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "TAEH.MI",
@@ -382,251 +382,251 @@
       "ticker": "EUHI.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 384,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "JNKE.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 175,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "GFA.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2172,
+      "rows": 2171,
       "ohlc_repaired_rows": 795,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-05-28",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "LAFRI.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2275,
+      "rows": 2274,
       "ohlc_repaired_rows": 685,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "SAUDI.MI",
       "status": "valid",
       "reason": "",
-      "rows": 529,
+      "rows": 528,
       "ohlc_repaired_rows": 183,
       "ohlc_invalid_rows": 0,
       "first_date": "2024-11-08",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "SRSA.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 868,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "AASI.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2216,
+      "rows": 2215,
       "ohlc_repaired_rows": 461,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-03-22",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "AEJ.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1984,
+      "rows": 1983,
       "ohlc_repaired_rows": 380,
       "ohlc_invalid_rows": 0,
       "first_date": "2019-02-22",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "CHINE.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1340,
+      "rows": 1339,
       "ohlc_repaired_rows": 477,
       "ohlc_invalid_rows": 0,
       "first_date": "2021-09-07",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "FLXC.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1910,
+      "rows": 1909,
       "ohlc_repaired_rows": 320,
       "ohlc_invalid_rows": 0,
       "first_date": "2019-06-11",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "HMCA.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2008,
+      "rows": 2007,
       "ohlc_repaired_rows": 597,
       "ohlc_invalid_rows": 0,
       "first_date": "2019-01-21",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "MCHN.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1449,
+      "rows": 1448,
       "ohlc_repaired_rows": 748,
       "ohlc_invalid_rows": 0,
       "first_date": "2021-04-07",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "FXC.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 199,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "CHIN.MI",
       "status": "valid",
       "reason": "",
-      "rows": 799,
+      "rows": 798,
       "ohlc_repaired_rows": 266,
       "ohlc_invalid_rows": 0,
       "first_date": "2023-10-18",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "EMAE.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 532,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "AJEUAS.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2274,
+      "rows": 2273,
       "ohlc_repaired_rows": 1069,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "CNEW.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1321,
+      "rows": 1320,
       "ohlc_repaired_rows": 457,
       "ohlc_invalid_rows": 0,
       "first_date": "2021-10-04",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XAXJ.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 1114,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "ALAT.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2216,
+      "rows": 2215,
       "ohlc_repaired_rows": 755,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-03-22",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "BRA.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 366,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "FLXB.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1906,
+      "rows": 1905,
       "ohlc_repaired_rows": 814,
       "ohlc_invalid_rows": 0,
       "first_date": "2019-06-17",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "IBZL.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 385,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XMBR.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 913,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "EST.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1969,
+      "rows": 1968,
       "ohlc_repaired_rows": 677,
       "ohlc_invalid_rows": 0,
       "first_date": "2019-03-15",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "TUR.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1969,
+      "rows": 1968,
       "ohlc_repaired_rows": 456,
       "ohlc_invalid_rows": 0,
       "first_date": "2019-03-15",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "AIQU.MI",
@@ -642,41 +642,41 @@
       "ticker": "LEMA.MI",
       "status": "valid",
       "reason": "",
-      "rows": 944,
+      "rows": 943,
       "ohlc_repaired_rows": 0,
       "ohlc_invalid_rows": 0,
       "first_date": "2023-03-24",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "EEMK.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 626,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "FEME.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1292,
+      "rows": 1291,
       "ohlc_repaired_rows": 489,
       "ohlc_invalid_rows": 0,
       "first_date": "2021-11-12",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "FLXE.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2252,
+      "rows": 2251,
       "ohlc_repaired_rows": 1014,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-31",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "GSEM.MI",
@@ -702,11 +702,11 @@
       "ticker": "EMHD.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 749,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "RIEM.MI",
@@ -722,41 +722,41 @@
       "ticker": "EMRG.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 1026,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "EMMUSC.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2156,
+      "rows": 2155,
       "ohlc_repaired_rows": 824,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-06-18",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "V3ML.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1046,
+      "rows": 1045,
       "ohlc_repaired_rows": 327,
       "ohlc_invalid_rows": 0,
       "first_date": "2022-10-31",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "VCEU.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2198,
+      "rows": 2197,
       "ohlc_repaired_rows": 701,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-04-19",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "AIME.MI",
@@ -782,11 +782,11 @@
       "ticker": "DXEZ.MI",
       "status": "valid",
       "reason": "",
-      "rows": 421,
+      "rows": 420,
       "ohlc_repaired_rows": 220,
       "ohlc_invalid_rows": 0,
       "first_date": "2025-04-22",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "FEUI.MI",
@@ -812,31 +812,31 @@
       "ticker": "EUPA.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1621,
+      "rows": 1620,
       "ohlc_repaired_rows": 806,
       "ohlc_invalid_rows": 0,
       "first_date": "2020-07-31",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "EUSD.MI",
       "status": "valid",
       "reason": "",
-      "rows": 315,
+      "rows": 314,
       "ohlc_repaired_rows": 59,
       "ohlc_invalid_rows": 0,
       "first_date": "2025-09-17",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "H50E.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 840,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "IQEE.MI",
@@ -852,51 +852,51 @@
       "ticker": "SDJE50.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 1134,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "LGEU.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1969,
+      "rows": 1968,
       "ohlc_repaired_rows": 581,
       "ohlc_invalid_rows": 0,
       "first_date": "2019-03-15",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "CAPE.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 1033,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "EURO.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 1078,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "EMUAA.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2192,
+      "rows": 2191,
       "ohlc_repaired_rows": 728,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-04-27",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "V3EA.MI",
@@ -912,11 +912,11 @@
       "ticker": "TEET.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1937,
+      "rows": 1936,
       "ohlc_repaired_rows": 393,
       "ohlc_invalid_rows": 0,
       "first_date": "2019-05-03",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "DFEA.MI",
@@ -932,11 +932,11 @@
       "ticker": "C40.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2241,
+      "rows": 2240,
       "ohlc_repaired_rows": 885,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-02-15",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "DAXESG.MI",
@@ -952,51 +952,51 @@
       "ticker": "CG1.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 963,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "EXS1.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 386,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "ISF.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 355,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "CSMIB.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2269,
+      "rows": 2268,
       "ohlc_repaired_rows": 210,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "MDAX.MI",
       "status": "valid",
       "reason": "",
-      "rows": 408,
+      "rows": 407,
       "ohlc_repaired_rows": 199,
       "ohlc_invalid_rows": 0,
       "first_date": "2025-05-08",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "100EUA.MI",
@@ -1012,71 +1012,71 @@
       "ticker": "SW2CHB.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2274,
+      "rows": 2273,
       "ohlc_repaired_rows": 441,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "SVE.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1584,
+      "rows": 1583,
       "ohlc_repaired_rows": 814,
       "ohlc_invalid_rows": 0,
       "first_date": "2020-09-22",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "VUKE.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2008,
+      "rows": 2007,
       "ohlc_repaired_rows": 814,
       "ohlc_invalid_rows": 0,
       "first_date": "2019-01-21",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "VMIG.MI",
       "status": "valid",
       "reason": "",
-      "rows": 881,
+      "rows": 882,
       "ohlc_repaired_rows": 304,
       "ohlc_invalid_rows": 0,
       "first_date": "2023-06-21",
-      "last_date": "2026-12-14"
+      "last_date": "2026-12-15"
     },
     {
       "ticker": "XDAX.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 537,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XMIB.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 844,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XSMI.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 622,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XMGA.MI",
@@ -1092,81 +1092,81 @@
       "ticker": "RS2K.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2216,
+      "rows": 2215,
       "ohlc_repaired_rows": 265,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-03-22",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "ANAE.MI",
       "status": "valid",
       "reason": "",
-      "rows": 554,
+      "rows": 553,
       "ohlc_repaired_rows": 185,
       "ohlc_invalid_rows": 0,
       "first_date": "2024-10-08",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "AIUU.MI",
       "status": "valid",
       "reason": "",
-      "rows": 760,
+      "rows": 759,
       "ohlc_repaired_rows": 137,
       "ohlc_invalid_rows": 0,
       "first_date": "2023-12-12",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "ENAM.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 859,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "SPTRE.MI",
       "status": "valid",
       "reason": "",
-      "rows": 352,
+      "rows": 351,
       "ohlc_repaired_rows": 81,
       "ohlc_invalid_rows": 0,
       "first_date": "2025-07-28",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "DXUS.MI",
       "status": "valid",
       "reason": "",
-      "rows": 559,
+      "rows": 558,
       "ohlc_repaired_rows": 163,
       "ohlc_invalid_rows": 0,
       "first_date": "2024-09-30",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "FUSA.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1318,
+      "rows": 1317,
       "ohlc_repaired_rows": 481,
       "ohlc_invalid_rows": 0,
       "first_date": "2021-10-07",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "FUSU.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1316,
+      "rows": 1315,
       "ohlc_repaired_rows": 344,
       "ohlc_invalid_rows": 0,
       "first_date": "2021-10-11",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "UNCA.MI",
@@ -1202,41 +1202,41 @@
       "ticker": "HSPD.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 1307,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "EQQQ.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 71,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "CSSPX.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 4,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "BBSC.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1088,
+      "rows": 1087,
       "ohlc_repaired_rows": 555,
       "ohlc_invalid_rows": 0,
       "first_date": "2022-09-01",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "SP1E.MI",
@@ -1252,51 +1252,51 @@
       "ticker": "CAPU.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 517,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "R2US.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 463,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "USAUSW.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2261,
+      "rows": 2260,
       "ohlc_repaired_rows": 859,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "V3NA.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1095,
+      "rows": 1094,
       "ohlc_repaired_rows": 483,
       "ohlc_invalid_rows": 0,
       "first_date": "2022-08-23",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "MOAT.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 761,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "DHSF.MI",
@@ -1312,21 +1312,21 @@
       "ticker": "XZMU.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2126,
+      "rows": 2125,
       "ohlc_repaired_rows": 421,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-07-31",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "YICAU.MI",
       "status": "valid",
       "reason": "",
-      "rows": 218,
+      "rows": 217,
       "ohlc_repaired_rows": 56,
       "ohlc_invalid_rows": 0,
       "first_date": "2026-02-09",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "TPXH.MI",
@@ -1362,21 +1362,21 @@
       "ticker": "JAPAN.MI",
       "status": "valid",
       "reason": "",
-      "rows": 569,
+      "rows": 568,
       "ohlc_repaired_rows": 194,
       "ohlc_invalid_rows": 0,
       "first_date": "2024-09-13",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "HSXD.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1570,
+      "rows": 1569,
       "ohlc_repaired_rows": 755,
       "ohlc_invalid_rows": 0,
       "first_date": "2020-10-12",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "IQJP.MI",
@@ -1392,71 +1392,71 @@
       "ticker": "N400.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 1114,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "IAPD.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 321,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "LDAP.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1376,
+      "rows": 1375,
       "ohlc_repaired_rows": 423,
       "ohlc_invalid_rows": 0,
       "first_date": "2021-07-19",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "PADV.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 772,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "JPNA.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2254,
+      "rows": 2253,
       "ohlc_repaired_rows": 723,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-04",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "V3PL.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1041,
+      "rows": 1040,
       "ohlc_repaired_rows": 377,
       "ohlc_invalid_rows": 0,
       "first_date": "2022-11-07",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "DXJF.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2275,
+      "rows": 2274,
       "ohlc_repaired_rows": 736,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XNJP.MI",
@@ -1502,151 +1502,151 @@
       "ticker": "TRVL.MI",
       "status": "valid",
       "reason": "",
-      "rows": 627,
+      "rows": 626,
       "ohlc_repaired_rows": 157,
       "ohlc_invalid_rows": 0,
       "first_date": "2024-06-24",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "BRES.MI",
       "status": "valid",
       "reason": "",
-      "rows": 674,
+      "rows": 673,
       "ohlc_repaired_rows": 93,
       "ohlc_invalid_rows": 0,
       "first_date": "2024-04-17",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "TELE.MI",
       "status": "valid",
       "reason": "",
-      "rows": 674,
+      "rows": 673,
       "ohlc_repaired_rows": 249,
       "ohlc_invalid_rows": 0,
       "first_date": "2024-04-17",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "BNKE.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2053,
+      "rows": 2052,
       "ohlc_repaired_rows": 145,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-11-12",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "CWE.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2274,
+      "rows": 2273,
       "ohlc_repaired_rows": 720,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "HLTW.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2275,
+      "rows": 2274,
       "ohlc_repaired_rows": 157,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "GUARD.MI",
       "status": "valid",
       "reason": "",
-      "rows": 380,
+      "rows": 379,
       "ohlc_repaired_rows": 152,
       "ohlc_invalid_rows": 0,
       "first_date": "2025-06-17",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "HSTE.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1510,
+      "rows": 1509,
       "ohlc_repaired_rows": 151,
       "ohlc_invalid_rows": 0,
       "first_date": "2021-01-08",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XLCS.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2093,
+      "rows": 2092,
       "ohlc_repaired_rows": 980,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-09-18",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XLYS.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2274,
+      "rows": 2273,
       "ohlc_repaired_rows": 468,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XLPS.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2274,
+      "rows": 2273,
       "ohlc_repaired_rows": 773,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XLES.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2274,
+      "rows": 2273,
       "ohlc_repaired_rows": 727,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XLFS.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2274,
+      "rows": 2273,
       "ohlc_repaired_rows": 721,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XLVS.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2274,
+      "rows": 2273,
       "ohlc_repaired_rows": 633,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XLIS.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2274,
+      "rows": 2273,
       "ohlc_repaired_rows": 919,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XLBS.MI",
@@ -1662,11 +1662,11 @@
       "ticker": "KSTR.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1375,
+      "rows": 1374,
       "ohlc_repaired_rows": 469,
       "ohlc_invalid_rows": 0,
       "first_date": "2021-07-21",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "STRX.MI",
@@ -1682,51 +1682,51 @@
       "ticker": "STSX.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 956,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "STNX.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 618,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "STZX.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 865,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "STWX.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 831,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "STQX.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 618,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "STPX.MI",
@@ -1742,111 +1742,111 @@
       "ticker": "STKX.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 935,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XUTC.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1571,
+      "rows": 1570,
       "ohlc_repaired_rows": 646,
       "ohlc_invalid_rows": 0,
       "first_date": "2020-10-09",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XWTS.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 806,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XDWC.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 862,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XDWS.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 584,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XDW0.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 496,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XDWF.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 686,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XDWH.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 317,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XDWI.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 691,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "MMLP.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1626,
+      "rows": 1625,
       "ohlc_repaired_rows": 701,
       "ohlc_invalid_rows": 0,
       "first_date": "2020-07-27",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "EPRE.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2275,
+      "rows": 2274,
       "ohlc_repaired_rows": 944,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "REEU.MI",
@@ -1872,21 +1872,21 @@
       "ticker": "EPRA.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 599,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "EENG.MI",
       "status": "valid",
       "reason": "",
-      "rows": 789,
+      "rows": 788,
       "ohlc_repaired_rows": 33,
       "ohlc_invalid_rows": 0,
       "first_date": "2023-11-03",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "GRCTB.MI",
@@ -1902,11 +1902,11 @@
       "ticker": "EGEHE.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1112,
+      "rows": 1111,
       "ohlc_repaired_rows": 556,
       "ohlc_invalid_rows": 0,
       "first_date": "2022-07-28",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "GREAL.MI",
@@ -1922,21 +1922,21 @@
       "ticker": "BCHN.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1965,
+      "rows": 1964,
       "ohlc_repaired_rows": 115,
       "ohlc_invalid_rows": 0,
       "first_date": "2019-03-21",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "EMQQ.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2077,
+      "rows": 2076,
       "ohlc_repaired_rows": 422,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-10-09",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "WEB3.MI",
@@ -1952,51 +1952,51 @@
       "ticker": "FAMMAI.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1083,
+      "rows": 1082,
       "ohlc_repaired_rows": 391,
       "ohlc_invalid_rows": 0,
       "first_date": "2022-09-09",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "FAMAMW.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1083,
+      "rows": 1082,
       "ohlc_repaired_rows": 463,
       "ohlc_invalid_rows": 0,
       "first_date": "2022-09-09",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "FBT.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1673,
+      "rows": 1672,
       "ohlc_repaired_rows": 752,
       "ohlc_invalid_rows": 0,
       "first_date": "2020-05-20",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "SCAR.MI",
       "status": "valid",
       "reason": "",
-      "rows": 733,
+      "rows": 732,
       "ohlc_repaired_rows": 89,
       "ohlc_invalid_rows": 0,
       "first_date": "2024-01-23",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "GRID.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1175,
+      "rows": 1174,
       "ohlc_repaired_rows": 237,
       "ohlc_invalid_rows": 0,
       "first_date": "2022-05-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "METE.MI",
@@ -2012,21 +2012,21 @@
       "ticker": "FAMWCS.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1079,
+      "rows": 1078,
       "ohlc_repaired_rows": 603,
       "ohlc_invalid_rows": 0,
       "first_date": "2022-09-15",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "FOHW.MI",
       "status": "valid",
       "reason": "",
-      "rows": 862,
+      "rows": 861,
       "ohlc_repaired_rows": 181,
       "ohlc_invalid_rows": 0,
       "first_date": "2023-07-20",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "FOFD.MI",
@@ -2042,31 +2042,31 @@
       "ticker": "CROP.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1217,
+      "rows": 1216,
       "ohlc_repaired_rows": 479,
       "ohlc_invalid_rows": 0,
       "first_date": "2022-03-01",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "CHPX.MI",
       "status": "valid",
       "reason": "",
-      "rows": 243,
+      "rows": 242,
       "ohlc_repaired_rows": 65,
       "ohlc_invalid_rows": 0,
       "first_date": "2026-01-05",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "AIQE.MI",
       "status": "valid",
       "reason": "",
-      "rows": 560,
+      "rows": 559,
       "ohlc_repaired_rows": 265,
       "ohlc_invalid_rows": 0,
       "first_date": "2024-09-26",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "HPNA.MI",
@@ -2082,21 +2082,21 @@
       "ticker": "HPRD.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2009,
+      "rows": 2008,
       "ohlc_repaired_rows": 906,
       "ohlc_invalid_rows": 0,
       "first_date": "2019-01-18",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "HNSC.MI",
       "status": "valid",
       "reason": "",
-      "rows": 942,
+      "rows": 941,
       "ohlc_repaired_rows": 237,
       "ohlc_invalid_rows": 0,
       "first_date": "2023-03-27",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "GCLE.MI",
@@ -2122,41 +2122,41 @@
       "ticker": "AGED.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 357,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "ISAG.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1159,
+      "rows": 1158,
       "ohlc_repaired_rows": 229,
       "ohlc_invalid_rows": 0,
       "first_date": "2022-05-24",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "RBOT.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 105,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "KWBE.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1510,
+      "rows": 1509,
       "ohlc_repaired_rows": 133,
       "ohlc_invalid_rows": 0,
       "first_date": "2021-01-08",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "KARS.MI",
@@ -2182,51 +2182,51 @@
       "ticker": "AIAI.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1899,
+      "rows": 1898,
       "ohlc_repaired_rows": 197,
       "ohlc_invalid_rows": 0,
       "first_date": "2019-06-26",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "BATT.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2235,
+      "rows": 2234,
       "ohlc_repaired_rows": 181,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-02-23",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "RENW.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1539,
+      "rows": 1538,
       "ohlc_repaired_rows": 249,
       "ohlc_invalid_rows": 0,
       "first_date": "2020-11-24",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "BTC.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1148,
+      "rows": 1147,
       "ohlc_repaired_rows": 560,
       "ohlc_invalid_rows": 0,
       "first_date": "2022-06-08",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "CYBR.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1731,
+      "rows": 1730,
       "ohlc_repaired_rows": 549,
       "ohlc_invalid_rows": 0,
       "first_date": "2020-02-25",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "VITA.MI",
@@ -2272,11 +2272,11 @@
       "ticker": "GENDED.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1936,
+      "rows": 1935,
       "ohlc_repaired_rows": 516,
       "ohlc_invalid_rows": 0,
       "first_date": "2019-04-26",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "GENDEE.MI",
@@ -2292,101 +2292,101 @@
       "ticker": "REUS.MI",
       "status": "valid",
       "reason": "",
-      "rows": 980,
+      "rows": 979,
       "ohlc_repaired_rows": 248,
       "ohlc_invalid_rows": 0,
       "first_date": "2023-02-01",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "DAPP.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1417,
+      "rows": 1416,
       "ohlc_repaired_rows": 185,
       "ohlc_invalid_rows": 0,
       "first_date": "2021-05-21",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "CURE.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1062,
+      "rows": 1061,
       "ohlc_repaired_rows": 365,
       "ohlc_invalid_rows": 0,
       "first_date": "2022-10-07",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "WTAI.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2040,
+      "rows": 2039,
       "ohlc_repaired_rows": 112,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-11-30",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "VOLT.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1730,
+      "rows": 1729,
       "ohlc_repaired_rows": 153,
       "ohlc_invalid_rows": 0,
       "first_date": "2020-02-26",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "WDNA.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1248,
+      "rows": 1247,
       "ohlc_repaired_rows": 492,
       "ohlc_invalid_rows": 0,
       "first_date": "2022-01-17",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XDER.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 718,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XMOV.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1419,
+      "rows": 1418,
       "ohlc_repaired_rows": 699,
       "ohlc_invalid_rows": 0,
       "first_date": "2021-05-19",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "WEBN.MI",
       "status": "valid",
       "reason": "",
-      "rows": 292,
+      "rows": 291,
       "ohlc_repaired_rows": 33,
       "ohlc_invalid_rows": 0,
       "first_date": "2025-10-20",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "AWDU.MI",
       "status": "valid",
       "reason": "",
-      "rows": 578,
+      "rows": 577,
       "ohlc_repaired_rows": 298,
       "ohlc_invalid_rows": 0,
       "first_date": "2024-09-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "AWDE.MI",
@@ -2402,11 +2402,11 @@
       "ticker": "ACWI.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2054,
+      "rows": 2053,
       "ohlc_repaired_rows": 209,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-11-09",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "PAACE.MI",
@@ -2422,21 +2422,21 @@
       "ticker": "WEWEU.MI",
       "status": "valid",
       "reason": "",
-      "rows": 97,
+      "rows": 96,
       "ohlc_repaired_rows": 41,
       "ohlc_invalid_rows": 0,
       "first_date": "2026-08-03",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "DXWO.MI",
       "status": "valid",
       "reason": "",
-      "rows": 559,
+      "rows": 558,
       "ohlc_repaired_rows": 189,
       "ohlc_invalid_rows": 0,
       "first_date": "2024-09-30",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "FGEU.MI",
@@ -2452,21 +2452,21 @@
       "ticker": "FGQI.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1321,
+      "rows": 1320,
       "ohlc_repaired_rows": 421,
       "ohlc_invalid_rows": 0,
       "first_date": "2021-10-04",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "HIDIV.MI",
       "status": "valid",
       "reason": "",
-      "rows": 446,
+      "rows": 445,
       "ohlc_repaired_rows": 219,
       "ohlc_invalid_rows": 0,
       "first_date": "2025-03-14",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "WORLD.MI",
@@ -2482,91 +2482,91 @@
       "ticker": "SDIV.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1224,
+      "rows": 1223,
       "ohlc_repaired_rows": 131,
       "ohlc_invalid_rows": 0,
       "first_date": "2022-02-18",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "HSWD.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1638,
+      "rows": 1637,
       "ohlc_repaired_rows": 728,
       "ohlc_invalid_rows": 0,
       "first_date": "2020-07-09",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "PSRW.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2274,
+      "rows": 2273,
       "ohlc_repaired_rows": 971,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "SWDA.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 3,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "JPGL.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1884,
+      "rows": 1883,
       "ohlc_repaired_rows": 774,
       "ohlc_invalid_rows": 0,
       "first_date": "2019-07-17",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "LGGL.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2009,
+      "rows": 2008,
       "ohlc_repaired_rows": 570,
       "ohlc_invalid_rows": 0,
       "first_date": "2019-01-18",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "5OGE.MI",
       "status": "valid",
       "reason": "",
-      "rows": 980,
+      "rows": 979,
       "ohlc_repaired_rows": 376,
       "ohlc_invalid_rows": 0,
       "first_date": "2023-02-01",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "EACW.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1830,
+      "rows": 1829,
       "ohlc_repaired_rows": 678,
       "ohlc_invalid_rows": 0,
       "first_date": "2019-10-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "SCWX.MI",
       "status": "valid",
       "reason": "",
-      "rows": 464,
+      "rows": 463,
       "ohlc_repaired_rows": 156,
       "ohlc_invalid_rows": 0,
       "first_date": "2025-02-14",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "CLIMA.MI",
@@ -2582,21 +2582,21 @@
       "ticker": "GOAT.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1589,
+      "rows": 1588,
       "ohlc_repaired_rows": 589,
       "ohlc_invalid_rows": 0,
       "first_date": "2020-09-15",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "V3AA.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1445,
+      "rows": 1444,
       "ohlc_repaired_rows": 623,
       "ohlc_invalid_rows": 0,
       "first_date": "2021-04-13",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "GGRE.MI",
@@ -2622,11 +2622,11 @@
       "ticker": "AGEB.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2274,
+      "rows": 2273,
       "ohlc_repaired_rows": 351,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "ASRD.MI",
@@ -2662,71 +2662,71 @@
       "ticker": "PEMD.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2274,
+      "rows": 2273,
       "ohlc_repaired_rows": 939,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "JMBA.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1786,
+      "rows": 1785,
       "ohlc_repaired_rows": 817,
       "ohlc_invalid_rows": 0,
       "first_date": "2019-12-03",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "DRGN.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1531,
+      "rows": 1530,
       "ohlc_repaired_rows": 459,
       "ohlc_invalid_rows": 0,
       "first_date": "2020-12-04",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "EMLI.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 401,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "CB3.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2208,
+      "rows": 2207,
       "ohlc_repaired_rows": 532,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-04-05",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "BT27.MI",
       "status": "valid",
       "reason": "",
-      "rows": 664,
+      "rows": 663,
       "ohlc_repaired_rows": 65,
       "ohlc_invalid_rows": 0,
       "first_date": "2024-04-29",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "JBEM.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1895,
+      "rows": 1894,
       "ohlc_repaired_rows": 435,
       "ohlc_invalid_rows": 0,
       "first_date": "2019-07-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "GEU7C.MI",
@@ -2742,21 +2742,21 @@
       "ticker": "DXG3.MI",
       "status": "valid",
       "reason": "",
-      "rows": 559,
+      "rows": 558,
       "ohlc_repaired_rows": 83,
       "ohlc_invalid_rows": 0,
       "first_date": "2024-09-30",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "DXG5.MI",
       "status": "valid",
       "reason": "",
-      "rows": 559,
+      "rows": 558,
       "ohlc_repaired_rows": 125,
       "ohlc_invalid_rows": 0,
       "first_date": "2024-09-30",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "H13E.MI",
@@ -2792,21 +2792,21 @@
       "ticker": "EIB5.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1856,
+      "rows": 1855,
       "ohlc_repaired_rows": 498,
       "ohlc_invalid_rows": 0,
       "first_date": "2019-08-28",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "SEGA.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 299,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "JE13.MI",
@@ -2822,11 +2822,11 @@
       "ticker": "BBEG.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1910,
+      "rows": 1909,
       "ohlc_repaired_rows": 552,
       "ohlc_invalid_rows": 0,
       "first_date": "2019-06-11",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "OG35.MI",
@@ -2842,51 +2842,51 @@
       "ticker": "GOVS.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 390,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "LGOV.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 1157,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "SS1EUA.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 521,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "VETY.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2009,
+      "rows": 2008,
       "ohlc_repaired_rows": 493,
       "ohlc_invalid_rows": 0,
       "first_date": "2019-01-18",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XYP1.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 442,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "YIE10.MI",
@@ -2940,8 +2940,8 @@
     },
     {
       "ticker": "MUNI.MI",
-      "status": "valid",
-      "reason": "",
+      "status": "invalid",
+      "reason": "stale",
       "rows": 1482,
       "ohlc_repaired_rows": 256,
       "ohlc_invalid_rows": 0,
@@ -2952,21 +2952,21 @@
       "ticker": "CSBGU3.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 326,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "JU13.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2165,
+      "rows": 2164,
       "ohlc_repaired_rows": 914,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-06-06",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "TRS3.MI",
@@ -2982,31 +2982,31 @@
       "ticker": "JT13.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1704,
+      "rows": 1703,
       "ohlc_repaired_rows": 312,
       "ohlc_invalid_rows": 0,
       "first_date": "2020-04-03",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "VDTE.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1402,
+      "rows": 1401,
       "ohlc_repaired_rows": 428,
       "ohlc_invalid_rows": 0,
       "first_date": "2021-06-11",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "TFRN.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1937,
+      "rows": 1936,
       "ohlc_repaired_rows": 478,
       "ohlc_invalid_rows": 0,
       "first_date": "2019-03-21",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XZEG.MI",
@@ -3022,21 +3022,21 @@
       "ticker": "GAGG.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2272,
+      "rows": 2271,
       "ohlc_repaired_rows": 372,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "GAGH.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1403,
+      "rows": 1402,
       "ohlc_repaired_rows": 300,
       "ohlc_invalid_rows": 0,
       "first_date": "2021-06-09",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "EJEGSS.MI",
@@ -3072,11 +3072,11 @@
       "ticker": "AGGH.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1909,
+      "rows": 1908,
       "ohlc_repaired_rows": 47,
       "ohlc_invalid_rows": 0,
       "first_date": "2019-06-12",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "EUAG.MI",
@@ -3092,41 +3092,41 @@
       "ticker": "E15S.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2171,
+      "rows": 2170,
       "ohlc_repaired_rows": 686,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-05-31",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "VAGF.MI",
       "status": "valid",
       "reason": "",
-      "rows": 1761,
+      "rows": 1760,
       "ohlc_repaired_rows": 303,
       "ohlc_invalid_rows": 0,
       "first_date": "2020-01-14",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "XBAG.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 417,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "GIST.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2003,
+      "rows": 2002,
       "ohlc_repaired_rows": 646,
       "ohlc_invalid_rows": 0,
       "first_date": "2019-01-23",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "ITPD.MI",
@@ -3172,11 +3172,11 @@
       "ticker": "XGII.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2273,
+      "rows": 2272,
       "ohlc_repaired_rows": 997,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "A01U.MI",
@@ -3192,21 +3192,21 @@
       "ticker": "FEDF.MI",
       "status": "valid",
       "reason": "",
-      "rows": 2274,
+      "rows": 2273,
       "ohlc_repaired_rows": 957,
       "ohlc_invalid_rows": 0,
       "first_date": "2018-01-02",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "MONEY.MI",
       "status": "valid",
       "reason": "",
-      "rows": 247,
+      "rows": 246,
       "ohlc_repaired_rows": 6,
       "ohlc_invalid_rows": 0,
       "first_date": "2025-12-29",
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-14"
     },
     {
       "ticker": "FLUSA.MI",
